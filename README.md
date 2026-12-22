@@ -60,7 +60,6 @@ All 12 planned development phases are fully implemented, verified, and documente
 
 ## 3. High-Level Architecture
 
-```
 +───────────────────────────────────────────────────────────────────────────+
 |                         AI AGENT APPLICATION                             |
 |    (OpenAI Agents SDK / Anthropic Claude / LangGraph / CrewAI / ADK)      |
