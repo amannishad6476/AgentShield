@@ -22,8 +22,6 @@ An AI agent cannot execute a protected tool without obtaining a single-use, cryp
 ### The Three Security Decisions
 
 Every tool request is deterministically evaluated against three potential outcomes:
-
-```
                   ┌───────────────────────────────────────────────┐
                   │          AgentShield Evaluation Engine        │
                   └───────────────────────┬───────────────────────┘
