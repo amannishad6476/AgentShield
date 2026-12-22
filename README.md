@@ -39,7 +39,6 @@ Every tool request is deterministically evaluated against three potential outcom
    │ Ephemeral grant │           │ Risk >= 75      │           │ Pauses for HITL │
    │ issued to agent │           │ Immutable halt  │           │ approval in UI  │
    └─────────────────┘           └─────────────────┘           └─────────────────┘
-```
 
 ---
 
