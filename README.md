@@ -9,7 +9,6 @@
 [![Tests](https://img.shields.io/badge/Tests-391%20Passed%20(1%20Skipped)-brightgreen.svg)](tests/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-lightgrey.svg)](LICENSE)
 
----
 
 ## 1. Overview
 
